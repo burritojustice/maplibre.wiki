@@ -1,4 +1,4 @@
-###List of potential features 
+### List of potential features 
 
 - geocode addresses (nominatum, pelias)
 - implement geojson-vt https://github.com/mapbox/geojson-vt
